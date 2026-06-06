@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "925a7aaf56067e8daba19a7031fdd7dc",
+    "content-hash": "5960cfdc4d3f2950b7ffad53f57c9ee9",
     "packages": [
         {
             "name": "appwrite/appwrite",
-            "version": "22.0.0",
+            "version": "25.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/appwrite/sdk-for-php.git",
-                "reference": "38546dd7193c6cc3af26193fdb3da3f8677eaef5"
+                "reference": "ec02d82ee772894ec108ea10f1ca4a62ed79162a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/appwrite/sdk-for-php/zipball/38546dd7193c6cc3af26193fdb3da3f8677eaef5",
-                "reference": "38546dd7193c6cc3af26193fdb3da3f8677eaef5",
+                "url": "https://api.github.com/repos/appwrite/sdk-for-php/zipball/ec02d82ee772894ec108ea10f1ca4a62ed79162a",
+                "reference": "ec02d82ee772894ec108ea10f1ca4a62ed79162a",
                 "shasum": ""
             },
             "require": {
@@ -27,7 +27,7 @@
             },
             "require-dev": {
                 "mockery/mockery": "1.6.12",
-                "phpunit/phpunit": "^10"
+                "phpunit/phpunit": "^12"
             },
             "type": "library",
             "autoload": {
@@ -43,10 +43,10 @@
             "support": {
                 "email": "team@appwrite.io",
                 "issues": "https://github.com/appwrite/sdk-for-php/issues",
-                "source": "https://github.com/appwrite/sdk-for-php/tree/22.0.0",
+                "source": "https://github.com/appwrite/sdk-for-php/tree/25.1.0",
                 "url": "https://appwrite.io/support"
             },
-            "time": "2026-04-03T16:21:08+00:00"
+            "time": "2026-06-05T11:29:40+00:00"
         },
         {
             "name": "cakephp/authorization",
